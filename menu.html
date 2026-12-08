@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="order-top">
+      <a href="https://www.swiggy.com/city/tumakuru/shree-family-dhaba-kotitopu-rest1104238" class="order-btn swiggy" target="_blank" rel="noopener">Order on Swiggy</a>
+      <a href="https://zomato.onelink.me/xqzv/cusmp26r" class="order-btn zomato" target="_blank" rel="noopener">Order on Zomato</a>
+    </div>
+  </nav>
+  <main>
+    <section class="menu-page">
+      <div id="bannerRow" class="banner-row"></div>
+     <h2>Our Menu</h2>
+<input type="text" id="searchInput" class="search-bar" placeholder="Search dishes...">
+
+      <div class="filters">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="veg">Veg</button>
+        <button data-filter="nonveg">Non-Veg</button>
+        <button data-filter="egg">Egg</button>
+        <button data-filter="natikoli">Nati Koli</button>
+        <button data-filter="beverage">Beverages</button>
+      </div>
+
+      <div id="notFound" class="not-found hidden">Sorry, this dish is not available.</div>
+
+      
+
+      <h3>Soup</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg Soup</h4><p>Item no. 1</p></div><span class="price">₹70</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Tomato Soup</h4><p>Item no. 2</p></div><span class="price">₹80</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Mushroom Soup</h4><p>Item no. 3</p></div><span class="price">₹90</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Sweet Corn Soup</h4><p>Item no. 4</p></div><span class="price">₹100</span></div>
+      </div>
+
+      <h3>Veg Starters</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Masala Papad</h4><p>Item no. 1</p></div><span class="price">₹80</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Green Salad</h4><p>Item no. 2</p></div><span class="price">₹60</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Congress (Masala)</h4><p>Item no. 3</p></div><span class="price">₹80</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Onion Pakoda</h4><p>Item no. 4</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Capsicum Pakoda</h4><p>Item no. 5</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>French Fries</h4><p>Item no. 6</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Paneer Pakoda</h4><p>Item no. 7</p></div><span class="price">₹160</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Santhe Pakoda</h4><p>Item no. 8</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg Vada</h4><p>Item no. 9</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Gobi Manchuri</h4><p>Item no. 10</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg Manchuri</h4><p>Item no. 11</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Paneer Manchuri</h4><p>Item no. 12</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Mushroom Manchuri</h4><p>Item no. 13</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Mushroom Kasturi</h4><p>Item no. 14</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Paneer Kasturi</h4><p>Item no. 15</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Babycorn Kasturi</h4><p>Item no. 16</p></div><span class="price">₹160</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Babycorn Manchuri</h4><p>Item no. 17</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Gobi Chilly</h4><p>Item no. 18</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Paneer Chilly</h4><p>Item no. 19</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Mushroom Chilly</h4><p>Item no. 20</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Babycorn Chilly</h4><p>Item no. 21</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Gobi Pepper Dry</h4><p>Item no. 22</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Paneer Pepper Dry</h4><p>Item no. 23</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Mushroom Pepper Dry</h4><p>Item no. 24</p></div><span class="price">₹140</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Babycorn Pepper Dry</h4><p>Item no. 25</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg 65</h4><p>Item no. 26</p></div><span class="price">₹140</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Mushroom 65</h4><p>Item no. 27</p></div><span class="price">₹140</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Paneer 65</h4><p>Item no. 28</p></div><span class="price">₹160</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Babycorn 65</h4><p>Item no. 29</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Gobi 65</h4><p>Item no. 30</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Gobi Kabab</h4><p>Item no. 31</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Paneer Kabab</h4><p>Item no. 32</p></div><span class="price">₹160</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Mushroom Kabab</h4><p>Item no. 33</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Paneer Tikka</h4><p>Item no. 34</p></div><span class="price">₹160</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Shree Spl Veg Dry</h4><p>Item no. 35</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Bendi Dry</h4><p>Item no. 36</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Bendi Fry</h4><p>Item no. 37</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Kaju Dry</h4><p>Item no. 38</p></div><span class="price">₹200</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg Hari Beri Kabab</h4><p>Item no. 39</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Paneer Hurbad</h4><p>Item no. 40</p></div><span class="price">₹180</span></div>
+      </div>
+
+      <h3>Noodles</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg Noodles</h4><p>Item no. 1</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg Hakka Noodles</h4><p>Item no. 2</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Noodles</h4><p>Item no. 3</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Noodles</h4><p>Item no. 4</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Hakka Chicken Noodles</h4><p>Item no. 5</p></div><span class="price">₹150</span></div>
+      </div>
+
+      <h3>Roti Items</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Tandoori Roti</h4><p>Item no. 1</p></div><span class="price">₹20</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Butter Roti</h4><p>Item no. 2</p></div><span class="price">₹25</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Kulcha</h4><p>Item no. 3</p></div><span class="price">₹30</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Butter Kulcha</h4><p>Item no. 4</p></div><span class="price">₹35</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Tandoori Naan</h4><p>Item no. 5</p></div><span class="price">₹35</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Butter Naan</h4><p>Item no. 6</p></div><span class="price">₹45</span></div>
+      </div>
+
+      <h3>Veg Curry</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Dal Fry</h4><p>Item no. 1</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Dal Tadka</h4><p>Item no. 2</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Dal Kolhapuri</h4><p>Item no. 3</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Tomato Masala</h4><p>Item no. 4</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Capsicum Masala</h4><p>Item no. 5</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg Curry</h4><p>Item no. 6</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg Kadai</h4><p>Item no. 7</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg Kolhapuri</h4><p>Item no. 8</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg Hydrabadi</h4><p>Item no. 9</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Aloo Gobi Masala</h4><p>Item no. 10</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Palak Plain</h4><p>Item no. 11</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Palak Paneer</h4><p>Item no. 12</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Paneer Butter Masala</h4><p>Item no. 13</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Bendi Masala</h4><p>Item no. 14</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Mushroom Masala</h4><p>Item no. 15</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Green Peas Masala</h4><p>Item no. 16</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Kaju Masala</h4><p>Item no. 17</p></div><span class="price">₹200</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Kaju Paneer Masala</h4><p>Item no. 18</p></div><span class="price">₹220</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Kaju Hydrabadi</h4><p>Item no. 19</p></div><span class="price">₹200</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Gobi Masala</h4><p>Item no. 20</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg Kurma</h4><p>Item no. 21</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Shree Veg Masala</h4><p>Item no. 22</p></div><span class="price">₹180</span></div>
+      </div>
+
+      <h3>Veg Rice</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg Fried Rice</h4><p>Item no. 1</p></div><span class="price">₹110</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Tomato Fried Rice</h4><p>Item no. 2</p></div><span class="price">₹110</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Ghee Rice</h4><p>Item no. 3</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Jeera Rice</h4><p>Item no. 4</p></div><span class="price">₹110</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Masala Rice</h4><p>Item no. 5</p></div><span class="price">₹110</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Dal Rice</h4><p>Item no. 6</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Dal Khichdi</h4><p>Item no. 7</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Palak Rice</h4><p>Item no. 8</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Palak Khichdi</h4><p>Item no. 9</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Lemon Rice</h4><p>Item no. 10</p></div><span class="price">₹90</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Curd Rice</h4><p>Item no. 11</p></div><span class="price">₹90</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Mushroom Fried Rice</h4><p>Item no. 12</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Mushroom Biriyani</h4><p>Item no. 13</p></div><span class="price">₹140</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Paneer Fried Rice</h4><p>Item no. 14</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Paneer Biriyani</h4><p>Item no. 15</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Kushka Rice</h4><p>Item no. 16</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Veg Biriyani</h4><p>Item no. 17</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>White Rice</h4><p>Item no. 18</p></div><span class="price">₹40</span></div>
+        <div class="dish" data-type="veg"><div class="dish-info"><h4>Curd</h4><p>Item no. 19</p></div><span class="price">₹10</span></div>
+      </div>
+
+      <h3>Egg Items</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Boiled Egg</h4><p>Item no. 1</p></div><span class="price">₹40</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Omelette</h4><p>Item no. 2</p></div><span class="price">₹80</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Burji</h4><p>Item no. 3</p></div><span class="price">₹80</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Fry</h4><p>Item no. 4</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Pakoda</h4><p>Item no. 5</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Chilly</h4><p>Item no. 6</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Manchuri</h4><p>Item no. 7</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg 65</h4><p>Item no. 8</p></div><span class="price">₹140</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Kolhapuri</h4><p>Item no. 9</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Hydarabadi</h4><p>Item no. 10</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Pepper Dry</h4><p>Item no. 11</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Kasturi</h4><p>Item no. 12</p></div><span class="price">₹140</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Masala</h4><p>Item no. 13</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Mughlai</h4><p>Item no. 14</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Dal Fry</h4><p>Item no. 15</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Kheema</h4><p>Item no. 16</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Khadai</h4><p>Item no. 17</p></div><span class="price">₹120</span></div>
+      </div>
+
+      <h3>Chicken Items</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Dry</h4><p>Item no. 1</p></div><span class="price">₹160</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Fry</h4><p>Item no. 2</p></div><span class="price">₹160</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Kabab</h4><p>Item no. 3</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Kabab (Boneless)</h4><p>Item no. 4</p></div><span class="price">₹170</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Lollipop</h4><p>Item no. 5</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken 65</h4><p>Item no. 6</p></div><span class="price">₹190</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken 65 (Boneless)</h4><p>Item no. 7</p></div><span class="price">₹210</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Raja</h4><p>Item no. 8</p></div><span class="price">₹190</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>French Chicken</h4><p>Item no. 9</p></div><span class="price">₹200</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chilly Chicken</h4><p>Item no. 10</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Manchuri</h4><p>Item no. 11</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Manchuri (Boneless)</h4><p>Item no. 12</p></div><span class="price">₹200</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Pepper Dry</h4><p>Item no. 13</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Lemon Chicken</h4><p>Item no. 14</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Guntur Chicken</h4><p>Item no. 15</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Pudeena Chicken</h4><p>Item no. 16</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Kasturi Chicken</h4><p>Item no. 17</p></div><span class="price">₹190</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Hydrabadi</h4><p>Item no. 18</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chilly Chicken (Andra Style)</h4><p>Item no. 19</p></div><span class="price">₹200</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Sole</h4><p>Item no. 20</p></div><span class="price">₹190</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Sukka</h4><p>Item no. 21</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Shree Spl Chicken Fry</h4><p>Item no. 22</p></div><span class="price">₹300</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Garlic Dry Chicken</h4><p>Item no. 23</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Chatpata</h4><p>Item no. 24</p></div><span class="price">₹200</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken 88</h4><p>Item no. 25</p></div><span class="price">₹210</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Liver Fry</h4><p>Item no. 26</p></div><span class="price">₹160</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Liver Sukka</h4><p>Item no. 27</p></div><span class="price">₹160</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Liver Pepper Dry</h4><p>Item no. 28</p></div><span class="price">₹160</span></div>
+      </div>
+
+      <h3>Chicken Curry</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Masala</h4><p>Item no. 1</p></div><span class="price">₹170</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Butter Chicken</h4><p>Item no. 2</p></div><span class="price">₹190</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Hyderbadi</h4><p>Item no. 3</p></div><span class="price">₹170</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Kadai</h4><p>Item no. 4</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Kolhapuri</h4><p>Item no. 5</p></div><span class="price">₹170</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Guntur Chicken Curry</h4><p>Item no. 6</p></div><span class="price">₹170</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Shree Spl Chicken Masala</h4><p>Item no. 7</p></div><span class="price">₹300</span></div>
+      </div>
+
+      <h3>Nati Koli (Country Chicken)</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="nonveg natikoli"><div class="dish-info"><h4>Nati Koli Fry</h4><p>Country chicken</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg natikoli"><div class="dish-info"><h4>Nati Koli Curry</h4><p>Country chicken</p></div><span class="price">₹190</span></div>
+        <div class="dish" data-type="nonveg natikoli"><div class="dish-info"><h4>Nati Koli Sukka</h4><p>Country chicken</p></div><span class="price">₹200</span></div>
+        <div class="dish" data-type="nonveg natikoli"><div class="dish-info"><h4>Nati Koli Hurbad</h4><p>Country chicken</p></div><span class="price">₹300</span></div>
+      </div>
+
+      <h3>Tandoori Items</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Tandoori Chicken Full</h4><p>Item no. 1</p></div><span class="price">₹400</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Tandoori Chicken Half</h4><p>Item no. 2</p></div><span class="price">₹250</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Tikka</h4><p>Item no. 3</p></div><span class="price">₹210</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Tandoori Kabab</h4><p>Item no. 4</p></div><span class="price">₹190</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Kalmi Kabab Chicken</h4><p>Item no. 5</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Irani Kabab</h4><p>Item no. 6</p></div><span class="price">₹200</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Banjara Kabab</h4><p>Item no. 7</p></div><span class="price">₹200</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Hafghani Kabab</h4><p>Item no. 8</p></div><span class="price">₹200</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Malai Kabab</h4><p>Item no. 9</p></div><span class="price">₹220</span></div>
+      </div>
+
+      <h3>Chicken &amp; Egg Rice</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Fried Rice</h4><p>Item no. 1</p></div><span class="price">₹100</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Biriyani</h4><p>Item no. 2</p></div><span class="price">₹130</span></div>
+        <div class="dish" data-type="egg"><div class="dish-info"><h4>Egg Jeera Rice</h4><p>Item no. 3</p></div><span class="price">₹120</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Biriyani</h4><p>Item no. 4</p></div><span class="price">₹150</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Fried Rice</h4><p>Item no. 5</p></div><span class="price">₹160</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Schezwan Rice</h4><p>Item no. 6</p></div><span class="price">₹190</span></div>
+      </div>
+
+      <h3>Special Chicken Items</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Hurbad</h4><p>Item no. 1</p></div><span class="price">₹250</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Schezwan Chicken</h4><p>Item no. 2</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Kurkure</h4><p>Item no. 3</p></div><span class="price">₹260</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Dragon Chicken</h4><p>Item no. 4</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Icy Spicy Chicken</h4><p>Item no. 5</p></div><span class="price">₹200</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Finger Chicken</h4><p>Item no. 6</p></div><span class="price">₹240</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Chicken Drumstick</h4><p>Item no. 7</p></div><span class="price">₹200</span></div>
+      </div>
+
+      <h3>Mutton Boti</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Boti Fry</h4><p>Item no. 1</p></div><span class="price">₹160</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Egg Boti Fry</h4><p>Item no. 2</p></div><span class="price">₹180</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Boti Sukka</h4><p>Item no. 3</p></div><span class="price">₹170</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Boti Masala</h4><p>Item no. 4</p></div><span class="price">₹160</span></div>
+      </div>
+
+      <h3>Mutton Items</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Mutton Fry</h4><p>Item no. 1</p></div><span class="price">₹200</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Mutton Pepper Dry</h4><p>Item no. 2</p></div><span class="price">₹220</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Mutton 65</h4><p>Item no. 3</p></div><span class="price">₹230</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Mutton Garlic Dry</h4><p>Item no. 4</p></div><span class="price">₹230</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Mutton Sukka</h4><p>Item no. 5</p></div><span class="price">₹230</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Mutton Chilly</h4><p>Item no. 6</p></div><span class="price">₹220</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Mutton Masala</h4><p>Item no. 7</p></div><span class="price">₹220</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Mutton Hyderabadi Masala</h4><p>Item no. 8</p></div><span class="price">₹220</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Mutton Kolhapuri</h4><p>Item no. 9</p></div><span class="price">₹220</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Mutton Biriyani</h4><p>Item no. 10</p></div><span class="price">₹220</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Mutton Hurbad</h4><p>Item no. 11</p></div><span class="price">₹300</span></div>
+      </div>
+
+      <h3>Fish Items</h3><p>(seasonal - subjected to availablity)</p>
+      <div class="dish-list">
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Fish Fry / Rava / Tava Fry</h4><p>Item no. 1</p></div><span class="price">N/A</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Fish Chilly / Mn / 65 / Dry</h4><p>Item no. 2</p></div><span class="price">N/A</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Fish Kabab</h4><p>Item no. 3</p></div><span class="price">N/A</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Fish Masala / Fry</h4><p>Item no. 4</p></div><span class="price">N/A</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Bangada Fish</h4><p>Item no. 5</p></div><span class="price">N/A</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Boneless Fish Masala &amp; Fry</h4><p>Item no. 6</p></div><span class="price">N/A</span></div>
+        <div class="dish" data-type="nonveg"><div class="dish-info"><h4>Prawns</h4><p>Item no. 7</p></div><span class="price">N/A</span></div>
+      </div>
+
+      <h3>Cola &amp; Water</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="beverage"><div class="dish-info"><h4>1/2 ltr Cola</h4><p>Item no. 1</p></div><span class="price">₹50</span></div>
+        <div class="dish" data-type="beverage"><div class="dish-info"><h4>200 ml Cola</h4><p>Item no. 2</p></div><span class="price">₹25</span></div>
+        <div class="dish" data-type="beverage"><div class="dish-info"><h4>2 ltr Water</h4><p>Item no. 3</p></div><span class="price">₹40</span></div>
+        <div class="dish" data-type="beverage"><div class="dish-info"><h4>1 ltr Water</h4><p>Item no. 4</p></div><span class="price">₹25</span></div>
+        <div class="dish" data-type="beverage"><div class="dish-info"><h4>1/2 ltr Soda</h4><p>Item no. 5</p></div><span class="price">₹25</span></div>
+        <div class="dish" data-type="beverage"><div class="dish-info"><h4>Paper Glass</h4><p>Item no. 6</p></div><span class="price">₹5</span></div>
+      </div>
+
+      <h3>Juice</h3>
+      <div class="dish-list">
+        <div class="dish" data-type="beverage"><div class="dish-info"><h4>Nimbu Juice</h4><p>Item no. 7</p></div><span class="price">₹40</span></div>
+        <div class="dish" data-type="beverage"><div class="dish-info"><h4>Lemon Soda</h4><p>Item no. 8</p></div><span class="price">₹50</span></div>
+        <div class="dish" data-type="beverage"><div class="dish-info"><h4>Lassi</h4><p>Item no. 9</p></div><span class="price">₹50</span></div>
+        <div class="dish" data-type="beverage"><div class="dish-info"><h4>Sweet &amp; Salt Soda</h4><p>Item no. 10</p></div><span class="price">₹50</span></div>
+      </div>
+
+    </section>
+    
+    <p class="disclaimer">Disclaimer: All food pictures used on this website are downloaded images and have no connection with the dhaba.</p>
+<p class="disclaimer">Disclaimer: Food prices are subject to raw material prices. If the prices of raw materials change, the food prices may vary.</p>
+  </main>
+
+  <script src="./script1.js/script1.js"></script>
+</body>
+</html>

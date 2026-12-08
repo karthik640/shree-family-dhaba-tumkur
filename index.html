@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shree Family Dhaba</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="dropdown">
+      <button class="dropdown-btn" id="dropdownBtn" aria-label="Open navigation menu">&#9776; Explore</button>
+      <ul class="dropdown-list" id="dropdownList">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="order-top">
+      <a href="https://www.swiggy.com/city/tumakuru/shree-family-dhaba-kotitopu-rest1104238" class="order-btn swiggy" target="_blank" rel="noopener">Order on Swiggy</a>
+      <a href="https://zomato.onelink.me/xqzv/cusmp26r" class="order-btn zomato" target="_blank" rel="noopener">Order on Zomato</a>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="hero-text">
+      <h1><img src="images1/logo.png" alt="Shree Family Dhaba" class="hero-logo"></h1>
+      <p>Tasty food, warm hospitality and a place for the whole family.</p>
+      <div class="hero-buttons">
+        <a href="menu.html" class="hero-btn">View Menu</a>
+        <a href="contact.html" class="hero-btn alt">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="about" id="about">
+    <h2>About Us</h2>
+
+        <div class="about-block">
+      <img src="images1/frontlook.jpeg" alt="Front view of the dhaba">
+      <p>
+        Welcome to <a href="https://www.google.co.in/maps/place/Shree+family+Dhaba/@13.3130964,77.1144927,17z/data=!3m1!4b1!4m6!3m5!1s0x3bb02d007fde6eff:0x3968726592e4e3cc!8m2!3d13.3130964!4d77.1170676!16s%2Fg%2F11xcql_m80?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" class="dhaba-link">Shree Family Dhaba</a>,
+        a place where good food and warm hospitality come together. We are located
+        on Ring Road, Tumkur, right on the main road, so you can find us easily
+        without any confusion or long detours. Whether you are travelling through
+        the city or living nearby, you can stop by for a quick meal or plan a
+        relaxed dinner with your loved ones. Our dhaba is built on a simple idea:
+        serve honest, tasty food in a comfortable setting where every guest feels
+        like part of the family. We take pride in our desi taste, and we look
+        forward to welcoming you.
+      </p>
+    </div>
+
+        <div class="about-block reverse">
+      <img src="images1/shreedhabanightviewfamilyscection1.jpeg" alt="Food served at the dhaba">
+      <p>
+        Our menu brings together a wide range of vegetarian and non-vegetarian
+        dishes, so everyone at the table can find something they love. Each dish
+        is cooked in the traditional dhaba style and served hot, with the rich
+        desi flavours our guests enjoy. We also have a comfortable family seating
+        section, where you can sit back, talk and enjoy your meal in peace. Our
+        team works hard to keep the place clean, the service quick and the
+        atmosphere friendly for guests of every age. If you would rather eat at
+        home, you can also order from us on Swiggy and Zomato. We hope every
+        visit leaves you full and happy, and we would love to see you again soon.
+      </p>
+    </div>
+  </section>
+
+  <hr>
+
+  <footer>
+    <div class="footer-info">
+      <h3>Visit Us</h3>
+      <p>
+        <a href="https://www.google.co.in/maps/place/Shree+family+Dhaba/@13.3130964,77.0980132,15z/data=!4m11!1m3!2m2!1sshree+dhaba+tumkur!6e5!3m6!1s0x3bb02d007fde6eff:0x3968726592e4e3cc!8m2!3d13.3130964!4d77.1170676!15sChJzaHJlZSBkaGFiYSB0dW1rdXJaFCISc2hyZWUgZGhhYmEgdHVta3VykgEUZmFzdF9mb29kX3Jlc3RhdXJhbnTgAQA!16s%2Fg%2F11xcql_m80?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">
+          Ringroad, Tumkur city, 572102
+        </a>
+      </p>
+    </div>
+
+    <div class="footer-info">
+      <h3>Contact</h3>
+      <p>umesh<br>
+        +91 6360349343</p>
+    </div>
+  </footer>
+  <p class="copy">&copy; Shree Family Dhaba</p>
+  
+
+  <script>
+    const dropdownBtn = document.getElementById('dropdownBtn');
+    const dropdownList = document.getElementById('dropdownList');
+
+    dropdownBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      dropdownList.classList.toggle('open');
+    });
+
+    document.addEventListener('click', function () {
+      dropdownList.classList.remove('open');
+    });
+  </script>
+</body>
+</html>
